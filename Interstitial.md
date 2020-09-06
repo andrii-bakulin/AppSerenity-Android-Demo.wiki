@@ -7,4 +7,4 @@
 ```
     booo isShowed = AdInterstitial.showAd();
 ```
-if in some cases AppSerenity cannot show banner [for example if it not ready on call `.showAd()`] method will return `FALSE`
+if in some cases AppSerenity cannot show banner, for example, if it not ready on-call `.showAd()`, the method will return `FALSE`
