@@ -4,7 +4,7 @@
 
 2. Click `Import .JAR/.AAR Package` then click Next
 
-3. Enter the location of `AppSerenity-7.1.0.aar` file and set `AppSerenitySDK` for Subproject name. Click Finish
+3. Enter the location of `AppSerenity-7.x.x.aar` file and set `AppSerenitySDK` for Subproject name. Click Finish
 
 4. Add next line to `settings.gradle`
 ```
@@ -26,16 +26,14 @@ allprojects {
 dependencies {
     ...
     implementation project(':AppSerenitySDK')
-    implementation 'com.google.android.gms:play-services-ads:18.3.0'
-    implementation 'com.google.android.gms:play-services-ads-identifier:17.0.0'
+    implementation 'com.google.android.gms:play-services-ads:20.4.0'
+    implementation 'com.google.android.gms:play-services-ads-identifier:17.1.0'
 
-    implementation 'com.adcolony:sdk:4.1.1'
-    implementation 'com.applovin:applovin-sdk:9.10.5'
-    implementation 'com.facebook.android:audience-network-sdk:5.6.0'
+    implementation 'com.adcolony:sdk:4.6.4'
 }
 ```
 
-7. Add to `AndroidManifest.xtml`
+7. Add to `AndroidManifest.xml`
 ```
     <application>
     ..
